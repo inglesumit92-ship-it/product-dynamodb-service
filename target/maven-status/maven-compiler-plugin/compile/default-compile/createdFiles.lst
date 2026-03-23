@@ -1,0 +1,13 @@
+com\example\productapi\exception\BadRequestException.class
+com\example\productapi\dto\ProductResponse.class
+com\example\productapi\exception\ResourceNotFoundException.class
+com\example\productapi\controller\ProductController.class
+com\example\productapi\config\DynamoDbConfig.class
+com\example\productapi\service\ProductService.class
+com\example\productapi\model\Product.class
+com\example\productapi\dto\ProductRequest.class
+com\example\productapi\ProductDynamodbServiceApplication.class
+com\example\productapi\config\DynamoDbProperties.class
+com\example\productapi\exception\ErrorResponse.class
+com\example\productapi\exception\GlobalExceptionHandler.class
+com\example\productapi\repository\ProductRepository.class

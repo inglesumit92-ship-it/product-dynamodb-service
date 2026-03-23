@@ -1,0 +1,13 @@
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\model\Product.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\dto\ProductResponse.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\exception\ResourceNotFoundException.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\controller\ProductController.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\dto\ProductRequest.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\repository\ProductRepository.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\exception\ErrorResponse.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\exception\BadRequestException.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\config\DynamoDbProperties.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\exception\GlobalExceptionHandler.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\config\DynamoDbConfig.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\service\ProductService.java
+C:\Users\LENOVO\Documents\workspace-spring-tool-suite-4-4.21.1.RELEASE\product-dynamodb-service-fixed.zip_expanded\product-dynamodb-service\src\main\java\com\example\productapi\ProductDynamodbServiceApplication.java
